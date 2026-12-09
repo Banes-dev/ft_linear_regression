@@ -1,4 +1,3 @@
-import math
 import json
 
 from colors import *
