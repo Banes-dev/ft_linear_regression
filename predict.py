@@ -23,7 +23,7 @@ def main() :
         if mileage < 0 or math.isnan(mileage) or math.isinf(mileage):
             print(f"{Red}Error : Mileage must be a valid positive number{Reset}")
             return
-    except ValueError :
+    except (ValueError, EOFError, KeyboardInterrupt) :
         print(f"{Red}Error : Invalid input, Please enter a valid number{Reset}")
         return
 
